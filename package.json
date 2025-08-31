@@ -1,0 +1,33 @@
+{
+  "name": "AI todo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate",
+    "studio": "drizzle-kit studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/pg": "^8.15.5",
+    "drizzle-kit": "^0.31.4",
+    "tsx": "^4.20.5"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "@huggingface/inference": "^4.7.1",
+    "@huggingface/transformers": "^3.7.2",
+    "D": "^1.0.0",
+    "dotenv": "^17.2.1",
+    "drizzle-orm": "^0.44.5",
+    "openai": "^5.16.0",
+    "pg": "^8.16.3",
+    "readline-sync": "^1.4.10"
+  }
+}
